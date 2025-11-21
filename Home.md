@@ -1,0 +1,2 @@
+Welcome to the Blocky-Text wiki!
+The blocky-text library is an educational tool designed to smooth the transition for new coders moving from a visual, block-based environment like MIT's Scratch to text-based Python programming. It achieves this by providing a simplified set of functions within the familiar turtle graphics library that use command names mirroring those found in Scratch, thus reducing the learning curve associated with entirely new syntax and command structures.
